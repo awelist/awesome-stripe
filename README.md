@@ -144,6 +144,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Stripe API Best Practices](https://stripe.com/docs/best-practices) – Recommendations for building safe and scalable integrations.
 - [Scaling SaaS with Stripe](https://stripe.com/resources) – Guides and case studies for SaaS product growth.
 - [Subscription Billing Tour](https://stripe.com/docs/billing/subscriptions/overview) – Overview of subscription capabilities and workflows.
+- [How to test subscription plan changes and proration before release](https://proofskiff.com/test-subscription-plan-changes-proration-before-release/) – Checks invoice lines and renewal dates after upgrades, scheduled downgrades, seat changes, and retries.
 
 ### Courses
 - *Build SaaS with Stripe* – Courses covering subscription workflows and API usage.
