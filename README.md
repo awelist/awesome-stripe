@@ -78,6 +78,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Stripe Billing](https://stripe.com/billing) – Billing engine for subscriptions, invoicing, proration, and metered billing.
 - [Customer Portal](https://stripe.com/docs/customer-management) – Hosted self-service portal for subscription management.
 - [Stripe Terminal](https://stripe.com/terminal) – SDK and hardware for in-person card payments.
+- [Plandalf](https://plandalf.com/) – Checkout builder for a Stripe account, with order bumps, one-click upsells, payment plans and embeds for existing websites.
 
 ## Subscriptions & SaaS
 
