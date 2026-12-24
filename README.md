@@ -124,6 +124,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Flask-Stripe](https://github.com/unt-lfc/flask-stripe) – Lightweight Flask extension for integrating Stripe payments.
 - [Frank Churn Interviews for Stripe](https://github.com/nar-vardanyan/frank-stripe-churn-interviews) – Open-source Cloudflare Worker that emails a short voice interview after a Stripe cancellation.
 - [nestjs-stripe](https://github.com/anchan828/nestjs-stripe) – NestJS module for building backend services with Stripe.
+- [scopegate-fsm](https://github.com/pjrpjr/scopegate-fsm) – Zero-dependency 1,870 B MIT quote-to-cash state machine with BigInt integer-cents math, ESIGN/UETA SHA-256 hash chain, and Stripe Connect Standard Direct Charge fee guards.
 
 ## UI Components
 
