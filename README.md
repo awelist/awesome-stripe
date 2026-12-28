@@ -83,7 +83,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Stripe Billing Subscriptions](https://stripe.com/docs/billing/subscriptions/overview) – Tools for creating, managing, and upgrading recurring subscriptions.
 - [Metered Billing](https://stripe.com/docs/billing/subscriptions/metered) – Usage-based billing system for consumption-driven SaaS products.
-- [Usage Records API](https://stripe.com/docs/billing/subscriptions/usage-records) – API for tracking customer usage in near real time.
+- [Usage Records API](https://docs.stripe.com/billing/subscriptions/usage-based) – API for tracking customer usage in near real time.
 - [Coupons & Trials](https://stripe.com/docs/billing/subscriptions/trials) – Features for promotions, trial periods, and onboarding offers.
 - [Stripe Migration Tools](https://github.com/stripe/stripe-migrate) – Utilities for migrating subscription data from external platforms.
 
@@ -115,6 +115,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Stripe VSCode Extension](https://marketplace.visualstudio.com/items?itemName=Stripe.stripe-vscode) – VSCode plugin for testing payments, logs, and webhooks.
 - [Stripe Postman Collection](https://github.com/stripe/postman) – Collection for exploring and testing the Stripe API using Postman.
 - [Stripe Terraform Provider](https://registry.terraform.io/providers/stripe/stripe/latest) – Infrastructure-as-code provider for managing Stripe resources declaratively.
+- [ucp-acp-validator](https://github.com/jason11758/ucp-acp-validator) – Zero-dependency MIT CLI and Node.js library to validate Google UCP 2026-08-25 (/.well-known/ucp) and OpenAI/Stripe ACP checkout manifests, robots.txt AI crawler directives, and CDN reachability.
 
 ## Open-Source Tools & Libraries
 
@@ -141,7 +142,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Traversy Media Stripe Guide](https://www.youtube.com/results?search_query=stripe+traversy+media) – Practical Stripe integration tutorials.
 
 ### Guides
-- [Stripe API Best Practices](https://stripe.com/docs/best-practices) – Recommendations for building safe and scalable integrations.
+- [Stripe API Best Practices](https://docs.stripe.com/security) – Recommendations for building safe and scalable integrations.
 - [Scaling SaaS with Stripe](https://stripe.com/resources) – Guides and case studies for SaaS product growth.
 - [Subscription Billing Tour](https://stripe.com/docs/billing/subscriptions/overview) – Overview of subscription capabilities and workflows.
 - [How to test subscription plan changes and proration before release](https://proofskiff.com/test-subscription-plan-changes-proration-before-release/) – Checks invoice lines and renewal dates after upgrades, scheduled downgrades, seat changes, and retries.
