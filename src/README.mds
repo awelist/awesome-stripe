@@ -55,6 +55,7 @@ toc = auto
     | - [Stripe Billing](https://stripe.com/billing) – Billing engine for subscriptions, invoicing, proration, and metered billing.
     | - [Customer Portal](https://stripe.com/docs/customer-management) – Hosted self-service portal for subscription management.
     | - [Stripe Terminal](https://stripe.com/terminal) – SDK and hardware for in-person card payments.
+    | - [Stripe Fee Calculator](https://stripe-fee-calculator-six.vercel.app/) – Interactive calculator for US Stripe card processing fees, payouts, and reverse pricing, with supplementary guides for ACH and Invoicing fees.
   }
 
   section "Subscriptions & SaaS" {
@@ -85,6 +86,7 @@ toc = auto
     | - [3D Secure / SCA](https://stripe.com/docs/strong-customer-authentication) – Authentication requirements for European payment regulations.
     | - [Stripe Disputes](https://stripe.com/docs/disputes) – Tools for responding to chargebacks and evidence submission.
     | - [PCI Compliance Guide](https://stripe.com/guides/pci-compliance) – Stripe-managed compliance model simplifying card security obligations.
+    | - [ChargebackDesk](https://thechargebackdesk.com/builder) – Browser-based dispute response builder with downloadable evidence packets, response text, and reference libraries covering Visa, Mastercard, American Express, Discover, and Stripe evidence requirements.
   }
 
   section "CLI & Developer Tools" {
